@@ -130,5 +130,12 @@
         "status": "posted",
         "tweet": "\ud83c\udde8\ud83c\uddf3 China mining restrictions raised Bitcoin infrastructure costs 35% to $6B yearly.\nEthereum staking in \ud83c\uddfa\ud83c\uddf8 US incurs $200M regulatory overhead.",
         "type": "crypto"
+    },
+    {
+        "link": null,
+        "date": "2026-11-29",
+        "status": "posted",
+        "tweet": "Alphabet processed 1.5 exabytes daily across \ud83c\uddfa\ud83c\uddf8 United States data centers in 2025. $GOOGL",
+        "type": "infrastructure"
     }
 ]
