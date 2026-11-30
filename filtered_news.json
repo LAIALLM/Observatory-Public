@@ -177,5 +177,12 @@
         "score": 0,
         "status": "processed",
         "tweet": null
+    },
+    {
+        "link": null,
+        "date": "2026-11-30",
+        "status": "posted",
+        "tweet": "\ud83c\uddfa\ud83c\uddf8 Bitcoin mining data centers consumed 75 TWh in 2025, matching annual usage of 7 million households.",
+        "type": "crypto"
     }
 ]
