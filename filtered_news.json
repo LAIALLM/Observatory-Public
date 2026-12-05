@@ -145,5 +145,12 @@
         "status": "posted",
         "tweet": "Bitcoin infrastructure sustains 7 TPS at 120 TWh annual energy. \nSolana infrastructure sustains 2000 TPS at 0.15 TWh annual energy.",
         "type": "crypto"
+    },
+    {
+        "link": null,
+        "date": "2026-12-05",
+        "status": "posted",
+        "tweet": "Amazon Web Services processed 2.4 exabytes of daily data in \ud83c\uddfa\ud83c\uddf8 United States facilities.\n$AMZN",
+        "type": "infrastructure"
     }
 ]
