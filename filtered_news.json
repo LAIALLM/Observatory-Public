@@ -138,5 +138,26 @@
         "status": "posted",
         "tweet": "Amazon Web Services processed 2.4 exabytes of daily data in \ud83c\uddfa\ud83c\uddf8 United States facilities.\n$AMZN",
         "type": "infrastructure"
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnBwYmY5OEhxZWhUdEhzQ3UxeWgtVW9uMGQyeHAxdlRZcEpZMmZUZ0tVbWhLd0V0ZEUtX2VuTkFTNUlEMFhGWldicTRNVU9admlTSWdneWhldTNJdzR6WUwzOEVoMnBGaGpEcjI0dFJpeGYtZHBvY3JlZURGWU5wdXM4VTZQblZiR0hMZW0zU2F4ekRTZFdrMUtR?oc=5",
+        "date": "2026-12-06",
+        "title": "Sejong Smart City Complex Leads 9,666 Homes Up for Subscription - Seoul Economic Daily",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnBwYmY5OEhxZWhUdEhzQ3UxeWgtVW9uMGQyeHAxdlRZcEpZMmZUZ0tVbWhLd0V0ZEUtX2VuTkFTNUlEMFhGWldicTRNVU9admlTSWdneWhldTNJdzR6WUwzOEVoMnBGaGpEcjI0dFJpeGYtZHBvY3JlZURGWU5wdXM4VTZQblZiR0hMZW0zU2F4ekRTZFdrMUtR?oc=5\" target=\"_blank\">Sejong Smart City Complex Leads 9,666 Homes Up for Subscription</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seoul Economic Daily</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "processed",
+        "tweet": "\ud83c\uddf0\ud83c\uddf7 NEWS: Sejong Smart City Complex leads subscription for 9,666 homes."
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnBwYmY5OEhxZWhUdEhzQ3UxeWgtVW9uMGQyeHAxdlRZcEpZMmZUZ0tVbWhLd0V0ZEUtX2VuTkFTNUlEMFhGWldicTRNVU9admlTSWdneWhldTNJdzR6WUwzOEVoMnBGaGpEcjI0dFJpeGYtZHBvY3JlZURGWU5wdXM4VTZQblZiR0hMZW0zU2F4ekRTZFdrMUtR?oc=5",
+        "date": "2026-12-06",
+        "title": "Sejong Smart City Complex Leads 9,666 Homes Up for Subscription - Seoul Economic Daily",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnBwYmY5OEhxZWhUdEhzQ3UxeWgtVW9uMGQyeHAxdlRZcEpZMmZUZ0tVbWhLd0V0ZEUtX2VuTkFTNUlEMFhGWldicTRNVU9admlTSWdneWhldTNJdzR6WUwzOEVoMnBGaGpEcjI0dFJpeGYtZHBvY3JlZURGWU5wdXM4VTZQblZiR0hMZW0zU2F4ekRTZFdrMUtR?oc=5\" target=\"_blank\">Sejong Smart City Complex Leads 9,666 Homes Up for Subscription</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seoul Economic Daily</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "posted",
+        "tweet": "\ud83c\uddf0\ud83c\uddf7 NEWS: Sejong Smart City Complex leads 9,666 homes up for subscription.",
+        "type": "news"
     }
 ]
