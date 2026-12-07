@@ -1,14 +1,6 @@
 [
     {
         "link": null,
-        "date": "2026-11-27",
-        "status": "posted",
-        "tweet": "\ud83c\udde8\ud83c\uddf3 China urban development firms complete 125 million square meters of sustainable infrastructure in 2026, up 18% from 2025 levels.",
-        "type": "statistical",
-        "category": "urban development firms"
-    },
-    {
-        "link": null,
         "date": "2026-11-28",
         "status": "posted",
         "tweet": "2026 projection: Solana validator hardware costs exceed $15,000 upfront, restricting the network to under 2,000 validators with 60% concentrated in \ud83c\uddfa\ud83c\uddf8 United States facilities.",
@@ -159,5 +151,25 @@
         "status": "posted",
         "tweet": "\ud83c\uddf0\ud83c\uddf7 NEWS: Sejong Smart City Complex leads 9,666 homes up for subscription.",
         "type": "news"
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGtjVXJjUjRXRDFEaXktWUFrSHZjVHdRQ09NVzVqN1lxbFREd0IzQ0c5aWRGYnpjYlByRHdJRzQ2SkhYWUtNd1VuUDdRUTZkbXJ3Y1p4aDNWZ3hEYkMtUWs2NFlMM3Y0SWkxUVZOTU9kTWk4LTg2a21EM2M1dVZCTzNWQ2dZTEZn?oc=5",
+        "date": "2026-12-07",
+        "title": "Hyundai Engineering & Construction Targets Advanced Markets With Energy Value Chain - \uc870\uc120\uc77c\ubcf4",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGtjVXJjUjRXRDFEaXktWUFrSHZjVHdRQ09NVzVqN1lxbFREd0IzQ0c5aWRGYnpjYlByRHdJRzQ2SkhYWUtNd1VuUDdRUTZkbXJ3Y1p4aDNWZ3hEYkMtUWs2NFlMM3Y0SWkxUVZOTU9kTWk4LTg2a21EM2M1dVZCTzNWQ2dZTEZn?oc=5\" target=\"_blank\">Hyundai Engineering & Construction Targets Advanced Markets With Energy Value Chain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">\uc870\uc120\uc77c\ubcf4</font>",
+        "similarity_excluded": "No",
+        "score": 5,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUEIyOWtUWnE2YUdRckVlazJ2RTM4RFZmTUNnelBxcGZtZzFOQlI4cGtvc0o3bnpYM1NTS292Zk5RTjVweXJyVldFbVkyX085c3YybVhDY1hCUTJfQ2otbnN3YUVvSGNtXzd6M05OQ29ZUW5xWHREMndSTVQwMzdMUHZxeHBGVlNxTmVxN0dHY1h1YzdUaEVGWUNhcnhna1draUpIVE1ueHNJUQ?oc=5",
+        "date": "2026-12-07",
+        "title": "How Putrajaya is testing smart city ideas for the rest of Malaysia - GovInsider",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUEIyOWtUWnE2YUdRckVlazJ2RTM4RFZmTUNnelBxcGZtZzFOQlI4cGtvc0o3bnpYM1NTS292Zk5RTjVweXJyVldFbVkyX085c3YybVhDY1hCUTJfQ2otbnN3YUVvSGNtXzd6M05OQ29ZUW5xWHREMndSTVQwMzdMUHZxeHBGVlNxTmVxN0dHY1h1YzdUaEVGWUNhcnhna1draUpIVE1ueHNJUQ?oc=5\" target=\"_blank\">How Putrajaya is testing smart city ideas for the rest of Malaysia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GovInsider</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
     }
 ]
