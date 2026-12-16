@@ -1,19 +1,5 @@
 [
     {
-        "link": null,
-        "date": "2026-12-05",
-        "status": "posted",
-        "tweet": "Bitcoin infrastructure sustains 7 TPS at 120 TWh annual energy. \nSolana infrastructure sustains 2000 TPS at 0.15 TWh annual energy.",
-        "type": "crypto"
-    },
-    {
-        "link": null,
-        "date": "2026-12-05",
-        "status": "posted",
-        "tweet": "Amazon Web Services processed 2.4 exabytes of daily data in \ud83c\uddfa\ud83c\uddf8 United States facilities.\n$AMZN",
-        "type": "infrastructure"
-    },
-    {
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnBwYmY5OEhxZWhUdEhzQ3UxeWgtVW9uMGQyeHAxdlRZcEpZMmZUZ0tVbWhLd0V0ZEUtX2VuTkFTNUlEMFhGWldicTRNVU9admlTSWdneWhldTNJdzR6WUwzOEVoMnBGaGpEcjI0dFJpeGYtZHBvY3JlZURGWU5wdXM4VTZQblZiR0hMZW0zU2F4ekRTZFdrMUtR?oc=5",
         "date": "2026-12-06",
         "title": "Sejong Smart City Complex Leads 9,666 Homes Up for Subscription - Seoul Economic Daily",
@@ -220,6 +206,156 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFAyV29YMkMzaXpvTUI2aDJWQXk1SHM0bnRwal9qRzZSenNLTTlhaGRxV3ZzN2NIWmhCVTZJMnh4NjBSelFfN2M2emRfNFdJWC0tWFBlT0I3a1MzbTlGSUVUOHF1REo0RGVUSHBvQVhaejM3QS1Ud1ZKN3ZhVUo?oc=5\" target=\"_blank\">UN Completes More Than 12 Infrastructure Projects in Khost and Paktia Provinces</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">8AM Media</font>",
         "similarity_excluded": "No",
         "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIT0JpeGIxOVNfNHR3c3VCV09wSWQ4Z052MEpOdTJ0LVJBTnpHWk5MSXZ2MUZjWWphQVZCZ1VxNHlfdm1WcktCWVZjNHo0VzV0M0ZqUEozWmduVkhEZ1FCdk1rUnh4ekpKY1g0VXpR0gFzQVVfeXFMT0Zta21pZWRjZkgyZ29PNFRfcUhzTU05a3JJTE1acC1QNGgtZ2s5dUNlaVlNbHJXbmljdDRlMWV1UjdWNHA3WlM3UV9VTFlYbEt6b1JTcTZqUEprdFYyUzRLQTM1eEhUTzlQaGZsRWl5bkVyWQ?oc=5",
+        "date": "2026-12-15",
+        "title": "Trunk Tools' Sarah Buchner: From rural carpenter to PhD, Stanford MBA, construction AI founder - CNBC",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBIT0JpeGIxOVNfNHR3c3VCV09wSWQ4Z052MEpOdTJ0LVJBTnpHWk5MSXZ2MUZjWWphQVZCZ1VxNHlfdm1WcktCWVZjNHo0VzV0M0ZqUEozWmduVkhEZ1FCdk1rUnh4ekpKY1g0VXpR0gFzQVVfeXFMT0Zta21pZWRjZkgyZ29PNFRfcUhzTU05a3JJTE1acC1QNGgtZ2s5dUNlaVlNbHJXbmljdDRlMWV1UjdWNHA3WlM3UV9VTFlYbEt6b1JTcTZqUEprdFYyUzRLQTM1eEhUTzlQaGZsRWl5bkVyWQ?oc=5\" target=\"_blank\">Trunk Tools' Sarah Buchner: From rural carpenter to PhD, Stanford MBA, construction AI founder</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+        "similarity_excluded": "No",
+        "score": 6,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWE5VGUwMEt2VVBycFRyYzd4Nm1WcGQ0OGlHWTN1VDV0ZEkzZURGbVJDM2doRmhsNzk4WVFkcjNpNVFwd2IwXzd0UnJyZWtBV1NnZ2ZFS2IxeXNONTEzdnZwbFRKcEVlQjhLTEsza0xWenZOcHNTLXNTcW9Ha1h2c1B5b0dHVTAzNmZF?oc=5",
+        "date": "2026-12-15",
+        "title": "AI Clearing lands $32M to spot construction delays - Axios",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWE5VGUwMEt2VVBycFRyYzd4Nm1WcGQ0OGlHWTN1VDV0ZEkzZURGbVJDM2doRmhsNzk4WVFkcjNpNVFwd2IwXzd0UnJyZWtBV1NnZ2ZFS2IxeXNONTEzdnZwbFRKcEVlQjhLTEsza0xWenZOcHNTLXNTcW9Ha1h2c1B5b0dHVTAzNmZF?oc=5\" target=\"_blank\">AI Clearing lands $32M to spot construction delays</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Axios</font>",
+        "similarity_excluded": "No",
+        "score": 8,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPM3hIdFB6OEc3RWY2NnpQNldqaExlbG9fZWtuYkh0a09ST3pEdWY1N3R5TTBMd3NQT09xMDhWd0NWYlNjWjhGYWVFdXk1TFBtd3Y2cVdWMFkzZ3czN0RmMkRPdUw0QndySVlOSkxXWm4xRkpNNC1xd0l1aWVUa1lNUTVZbjVIc1prd3BYcVExcGNINjk5dmJ3WXBCc3RCT0w0TWVYRFZTUTNsLUVnNElaRGFldnlaSkVzSDk0TjlqSzdpVnctLXhiemJmVkJmek5lYmxQR3c5VTZOZThxSmdUYnBnT3dWM2hyTmlyTUFnWEppLXlzTjAxNXhLMjQ5VUdiQ18yaFhMY0JrbDUzTXFGRmkxdk9ZVnJFVDFrZWdTQ0Y?oc=5",
+        "date": "2026-12-15",
+        "title": "Olenox CEO Reflects on Transformational 2025-2026; Building Integrated Energy and Infrastructure Acquisition and Operational Platforms - The Des Moines Register",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAJBVV95cUxPM3hIdFB6OEc3RWY2NnpQNldqaExlbG9fZWtuYkh0a09ST3pEdWY1N3R5TTBMd3NQT09xMDhWd0NWYlNjWjhGYWVFdXk1TFBtd3Y2cVdWMFkzZ3czN0RmMkRPdUw0QndySVlOSkxXWm4xRkpNNC1xd0l1aWVUa1lNUTVZbjVIc1prd3BYcVExcGNINjk5dmJ3WXBCc3RCT0w0TWVYRFZTUTNsLUVnNElaRGFldnlaSkVzSDk0TjlqSzdpVnctLXhiemJmVkJmek5lYmxQR3c5VTZOZThxSmdUYnBnT3dWM2hyTmlyTUFnWEppLXlzTjAxNXhLMjQ5VUdiQ18yaFhMY0JrbDUzTXFGRmkxdk9ZVnJFVDFrZWdTQ0Y?oc=5\" target=\"_blank\">Olenox CEO Reflects on Transformational 2025-2026; Building Integrated Energy and Infrastructure Acquisition and Operational Platforms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Des Moines Register</font>",
+        "similarity_excluded": "No",
+        "score": 2,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdVJ5LVRCaVk5REs1Ny0xN1RDaWtVVi1jYTBZeTYydUZKelJZTWpTeHVIV2xGUzVNMlhjRmFueGJnVG1Bd2JNOGxqdGpTeG1MQVVWOVplUXItekJFeUVueHdjMVNBaDU0WTJ6TlFvenVGakVZXzVBbzRycHpISktMeG9LczZPZkU1V1E?oc=5",
+        "date": "2026-12-15",
+        "title": "Modal Brings Windows to AI Agent Infrastructure - The Futurum Group",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOdVJ5LVRCaVk5REs1Ny0xN1RDaWtVVi1jYTBZeTYydUZKelJZTWpTeHVIV2xGUzVNMlhjRmFueGJnVG1Bd2JNOGxqdGpTeG1MQVVWOVplUXItekJFeUVueHdjMVNBaDU0WTJ6TlFvenVGakVZXzVBbzRycHpISktMeG9LczZPZkU1V1E?oc=5\" target=\"_blank\">Modal Brings Windows to AI Agent Infrastructure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Futurum Group</font>",
+        "similarity_excluded": "No",
+        "score": 0,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLUnF3b2NfSVVFNzFIbmVoZ0k2dnhyVlV5M2k1emJwdGtsdzVFd2ktNUZjTWFDWEZzYVNLQU53em5PcTVxTDhMRU1ZcE5GOGRtNnNyYkoxbUYwZUFrSHh3d3FLbTAyNGRTdnFCd3FlOE5mUlU?oc=5",
+        "date": "2026-12-15",
+        "title": "Infrastructure as Code \u2014 Latest News, Reports & Analysis - The Hacker News",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBLUnF3b2NfSVVFNzFIbmVoZ0k2dnhyVlV5M2k1emJwdGtsdzVFd2ktNUZjTWFDWEZzYVNLQU53em5PcTVxTDhMRU1ZcE5GOGRtNnNyYkoxbUYwZUFrSHh3d3FLbTAyNGRTdnFCd3FlOE5mUlU?oc=5\" target=\"_blank\">Infrastructure as Code \u2014 Latest News, Reports & Analysis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hacker News</font>",
+        "similarity_excluded": "No",
+        "score": 0,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR3RRX0xNdmJWRHJLVmxvOFlDQ212bUttbFJvRUxacHBweEVRRVBWc05xdUN5X1FBSHB1RGFCNVB4MjVRMk16ekZKVnh6YXZwN1gySDRFZ0R1SGxfSEVEcTFmQXNIRnhTSXpzTnpwaFlwdGk1VmdudGFDajFTZUFicExRUDVUQVZzSm93ZEItV25fbzYtZU1MYlpFeGVtYXNjUGZ0QWYxYXdla3BQei1xNm9Mbw?oc=5",
+        "date": "2026-12-15",
+        "title": "IHO opens Infrastructure Centre in Korea - Hydro International",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNR3RRX0xNdmJWRHJLVmxvOFlDQ212bUttbFJvRUxacHBweEVRRVBWc05xdUN5X1FBSHB1RGFCNVB4MjVRMk16ekZKVnh6YXZwN1gySDRFZ0R1SGxfSEVEcTFmQXNIRnhTSXpzTnpwaFlwdGk1VmdudGFDajFTZUFicExRUDVUQVZzSm93ZEItV25fbzYtZU1MYlpFeGVtYXNjUGZ0QWYxYXdla3BQei1xNm9Mbw?oc=5\" target=\"_blank\">IHO opens Infrastructure Centre in Korea</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hydro International</font>",
+        "similarity_excluded": "No",
+        "score": 3,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOXVDdHpiS3NvTlZTQ0wteUlWb19UT1ZWdGVaR1g5VjlPUGtpdDN2SWFXUDM5eWNzNkxma1A4VjBSWVdFXzkwQTFTZ3EwUzJ3UXFMRjNYLS1wVW5CcXNVMjhaZDVGLWgwbnhyS0FuelY0amxLYWpSaGNRMWQ2WnRiVklvLVRvUG91SjZKeGdXaG1LMEhNaF9VTHZjSnVuUXVLeFFBUW8wTno1TEZEMEVnZEt6cFdWRlZnOUFj?oc=5",
+        "date": "2026-12-15",
+        "title": "The $521 Billion AI Boom: Who Gets to Own the Infrastructure? - StreetInsider",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOXVDdHpiS3NvTlZTQ0wteUlWb19UT1ZWdGVaR1g5VjlPUGtpdDN2SWFXUDM5eWNzNkxma1A4VjBSWVdFXzkwQTFTZ3EwUzJ3UXFMRjNYLS1wVW5CcXNVMjhaZDVGLWgwbnhyS0FuelY0amxLYWpSaGNRMWQ2WnRiVklvLVRvUG91SjZKeGdXaG1LMEhNaF9VTHZjSnVuUXVLeFFBUW8wTno1TEZEMEVnZEt6cFdWRlZnOUFj?oc=5\" target=\"_blank\">The $521 Billion AI Boom: Who Gets to Own the Infrastructure?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">StreetInsider</font>",
+        "similarity_excluded": "No",
+        "score": 0,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUjVDbkREbHFzZmZVRDVyUDdoc3lLd2F3ejd3RjgwaVVCcGxTLTBEQkRBRnR5akJnQXRGUFFWWExNZ3dxajc2c3U4N1B1eWNnUkw0WmpDbnlURHdtYmR4UVBJX25IdXVDaGpRN1hMS2tKNXpVQ19CcTFVbVBfWDJzM2pWRVEzTnZVZHplcUtCSFljT3ZPR0ZRSDZydXktcGJ2Z0I0OGlEeXdRT1JMNVlSN2VCSDRpN0NMejdmcktzYTM?oc=5",
+        "date": "2026-12-15",
+        "title": "Accelecom Selected by Serverfarm to Enhance Digital Infrastructure Across Georgia - EIN News",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUjVDbkREbHFzZmZVRDVyUDdoc3lLd2F3ejd3RjgwaVVCcGxTLTBEQkRBRnR5akJnQXRGUFFWWExNZ3dxajc2c3U4N1B1eWNnUkw0WmpDbnlURHdtYmR4UVBJX25IdXVDaGpRN1hMS2tKNXpVQ19CcTFVbVBfWDJzM2pWRVEzTnZVZHplcUtCSFljT3ZPR0ZRSDZydXktcGJ2Z0I0OGlEeXdRT1JMNVlSN2VCSDRpN0NMejdmcktzYTM?oc=5\" target=\"_blank\">Accelecom Selected by Serverfarm to Enhance Digital Infrastructure Across Georgia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EIN News</font>",
+        "similarity_excluded": "No",
+        "score": 4,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOVM0S29lN3lGRGN1RVlFelFoUS00bjZKdDNDaElIMFBOYVo0WUJoZ2wzUUdqWnNLU3JkMlZCUFNyN09Wb2lVQXE3M3E5U0FiOTdJcG9ZdDNTc1JYYU5LTlRKVTFVME1TWk00R0tidU5Xa19FZEpwVjJRLWZYb2o5eXA3Z29wT0l4dDJCZHZQeE5WUlJHTWxrcnpWbmZfQkR1UkMycVd0U1dPZHpQZUdxdDM0dGRrMFZkcDBISVJYWjg3Y3lCb05BVDFwUWVfMldXclpqR0plODFKODNPejVrdFN1Z2VNWGhFVkE?oc=5",
+        "date": "2026-12-15",
+        "title": "Vectanor and Jakarto Partner to Help Municipalities Turn Precise Infrastructure Data Into Optimized Public Works - EIN News",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOVM0S29lN3lGRGN1RVlFelFoUS00bjZKdDNDaElIMFBOYVo0WUJoZ2wzUUdqWnNLU3JkMlZCUFNyN09Wb2lVQXE3M3E5U0FiOTdJcG9ZdDNTc1JYYU5LTlRKVTFVME1TWk00R0tidU5Xa19FZEpwVjJRLWZYb2o5eXA3Z29wT0l4dDJCZHZQeE5WUlJHTWxrcnpWbmZfQkR1UkMycVd0U1dPZHpQZUdxdDM0dGRrMFZkcDBISVJYWjg3Y3lCb05BVDFwUWVfMldXclpqR0plODFKODNPejVrdFN1Z2VNWGhFVkE?oc=5\" target=\"_blank\">Vectanor and Jakarto Partner to Help Municipalities Turn Precise Infrastructure Data Into Optimized Public Works</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EIN News</font>",
+        "similarity_excluded": "No",
+        "score": 6,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTUV4Q3FUcFhXZF9wUnBvelMyZHpfUGVqbGw4Z0NZam9iS3dEOWcwWnVuNzJDQVR5Y2NBekc1Z0hSYWVlaVFZNi16NXE4ZkZoMkd5ZkdLZWdjQkV0S2pKNURyUVJkS1psTEtENzRUOTIyODFoRS05REpudmhnZW1vdTVwZmRITllvRW4ybmRPV0pZZXpQNnlOZk5ZdVNPYXZaNDlTSkNlYw?oc=5",
+        "date": "2026-12-15",
+        "title": "From Mexico to Suzhou: One architect\u2019s search for better cities - EIN News",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPTUV4Q3FUcFhXZF9wUnBvelMyZHpfUGVqbGw4Z0NZam9iS3dEOWcwWnVuNzJDQVR5Y2NBekc1Z0hSYWVlaVFZNi16NXE4ZkZoMkd5ZkdLZWdjQkV0S2pKNURyUVJkS1psTEtENzRUOTIyODFoRS05REpudmhnZW1vdTVwZmRITllvRW4ybmRPV0pZZXpQNnlOZk5ZdVNPYXZaNDlTSkNlYw?oc=5\" target=\"_blank\">From Mexico to Suzhou: One architect\u2019s search for better cities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EIN News</font>",
+        "similarity_excluded": "No",
+        "score": 0,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUThVdnZHNzVwN2VwcWVuc1VpcFVRekZFTW1xN1ZZazFYNzA1Y0RlTFAzRFhHeFZYZkFsUVVJc083SlluaE93b3JtM2s5eG92QmR4RXZKVmE3MmRjU0ZFcUtqczRpWTZ4YlEyVmdmRUU2UkNrWHhLZjBlUmpjV2NnM1dicnpfS01idmdudFV3SmVhRmxVbXdpc3RUSC1LQllhTDVJZzhnVkVFUTV5MDR4OFlGdE9vQWptRUhaeHFzVmxiZWpNanFNOXhUZ2c5b04wd1YtSnZaVE1ySlB3MXF6Q3ZNQjZpV3BlYkROY0pJRmFyM0NmRFJyY0JB0gGAAkFVX3lxTFB1eEk3eUhBeHEtNC11NXU0Q1FoSTd2bkxrMW52UVR1Ml9HRGFSazNsNW1ma3hWNG5HSzJKY00wLV9lOC0zT3VxeVgtaG9yUEdwdzUzYzJZUUk1QmdoZDlpSlR5VzFOS3VDQU1Lb2s2YnQ5OGM3Yk9uOF9qekRHLW1ZcmNvakFBOHNZOVlUUVF4QTlTQ29ua2pMcWtNb1poc0dXRFU1SFNXcVRYNnVRblZLUUQxV2h6SkJWZE9ad2F0SzBnaElVaXRBTkhYa3hjWlRHVHZpTk91WGJIZTA2UVk3U25pNk1NUjhrbEYycWhvMVo3aGhhMUVSaWUyZ1BwdFo?oc=5",
+        "date": "2026-12-15",
+        "title": "MLC Raghu Kautilya: Abolish urban development authorities if they fail to provide affordable sites - The Hindu",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUThVdnZHNzVwN2VwcWVuc1VpcFVRekZFTW1xN1ZZazFYNzA1Y0RlTFAzRFhHeFZYZkFsUVVJc083SlluaE93b3JtM2s5eG92QmR4RXZKVmE3MmRjU0ZFcUtqczRpWTZ4YlEyVmdmRUU2UkNrWHhLZjBlUmpjV2NnM1dicnpfS01idmdudFV3SmVhRmxVbXdpc3RUSC1LQllhTDVJZzhnVkVFUTV5MDR4OFlGdE9vQWptRUhaeHFzVmxiZWpNanFNOXhUZ2c5b04wd1YtSnZaVE1ySlB3MXF6Q3ZNQjZpV3BlYkROY0pJRmFyM0NmRFJyY0JB0gGAAkFVX3lxTFB1eEk3eUhBeHEtNC11NXU0Q1FoSTd2bkxrMW52UVR1Ml9HRGFSazNsNW1ma3hWNG5HSzJKY00wLV9lOC0zT3VxeVgtaG9yUEdwdzUzYzJZUUk1QmdoZDlpSlR5VzFOS3VDQU1Lb2s2YnQ5OGM3Yk9uOF9qekRHLW1ZcmNvakFBOHNZOVlUUVF4QTlTQ29ua2pMcWtNb1poc0dXRFU1SFNXcVRYNnVRblZLUUQxV2h6SkJWZE9ad2F0SzBnaElVaXRBTkhYa3hjWlRHVHZpTk91WGJIZTA2UVk3U25pNk1NUjhrbEYycWhvMVo3aGhhMUVSaWUyZ1BwdFo?oc=5\" target=\"_blank\">MLC Raghu Kautilya: Abolish urban development authorities if they fail to provide affordable sites</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hindu</font>",
+        "similarity_excluded": "No",
+        "score": 0,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMVlCekUyQVhlU21FdXhkZDJWXzBjUDhrSFB5U3A2RVpweFB1STMxbVM3em82dHRwazFnZzVXaThQRnRfbU5zeHFyUjdBbzIyeERWRVQzNzVRei1LWC1rWGlzOURSMUdZSXlzcllhQXFhSDBnTnFVSjQ3bElickU5dFE2Mkc1eUhHeDJ1REMtNFdWODUwUW9SYWwxYXJ1cXJnM181aXI3OHNtcmltUTQ0bDNpYzFkWWhwMGpQdEN4ZFZ2amFxVW4teTBoZXNpckpVYmRxeml6Nm5nU3hXV2cxRW1idW9ZQ1h3UlJlbENCM2V6eV9HV29KWklBQ01HNlZnNDQ1cm1BdXU5cEdHVGVXVXdRZVd6QQ?oc=5",
+        "date": "2026-12-15",
+        "title": "TILIA \u2013 Romanian Cities Summit to return to Ia\u0219i in April 2027 with some of the most influential voices in global urban planning - Business Review",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgJBVV95cUxQMVlCekUyQVhlU21FdXhkZDJWXzBjUDhrSFB5U3A2RVpweFB1STMxbVM3em82dHRwazFnZzVXaThQRnRfbU5zeHFyUjdBbzIyeERWRVQzNzVRei1LWC1rWGlzOURSMUdZSXlzcllhQXFhSDBnTnFVSjQ3bElickU5dFE2Mkc1eUhHeDJ1REMtNFdWODUwUW9SYWwxYXJ1cXJnM181aXI3OHNtcmltUTQ0bDNpYzFkWWhwMGpQdEN4ZFZ2amFxVW4teTBoZXNpckpVYmRxeml6Nm5nU3hXV2cxRW1idW9ZQ1h3UlJlbENCM2V6eV9HV29KWklBQ01HNlZnNDQ1cm1BdXU5cEdHVGVXVXdRZVd6QQ?oc=5\" target=\"_blank\">TILIA \u2013 Romanian Cities Summit to return to Ia\u0219i in April 2027 with some of the most influential voices in global urban planning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Review</font>",
+        "similarity_excluded": "No",
+        "score": 3,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmZNMmNVS3Vsa3NNRGxiamNsMzI5VVJJd3l3alc1VjNNZUtkQ0NxOUpLOGRTU3hpSk9YaTF6SmFTaW9PRXBHdHlqYmVmb1pMYmQyd0FaQjdvU1JrdjlCal9LcVBfMWFXTTZaVmhHU3FuSXJwSFhTRkxGM0p3eHNkUURHMG5CU2w1a0YwMDFySmxjbklCNDJlTFRn?oc=5",
+        "date": "2026-12-15",
+        "title": "Kimilili earns national award for prudent use of World Bank Funds - Kenya News Agency",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmZNMmNVS3Vsa3NNRGxiamNsMzI5VVJJd3l3alc1VjNNZUtkQ0NxOUpLOGRTU3hpSk9YaTF6SmFTaW9PRXBHdHlqYmVmb1pMYmQyd0FaQjdvU1JrdjlCal9LcVBfMWFXTTZaVmhHU3FuSXJwSFhTRkxGM0p3eHNkUURHMG5CU2w1a0YwMDFySmxjbklCNDJlTFRn?oc=5\" target=\"_blank\">Kimilili earns national award for prudent use of World Bank Funds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kenya News Agency</font>",
+        "similarity_excluded": "No",
+        "score": 3,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUkZJWHRkOFJxN0hvUnRZQWtGTnlCZGgydHFFYUpiRTU1Q0NfVEltdThuTkI0cjMtNUVrOHd6YmVuTHhmcXlZaThaTDg1SEVmX1VJMUVZSTlVbTdFMzY5d053Y1lVQXRCcGxnOFRSUW1jVnNqUTc2UDdOZy1pZXlQVUx5VkszQTA1U1hKNm1xeHVUVXRDZ1Y5MWRSbkQySl9v?oc=5",
+        "date": "2026-12-15",
+        "title": "Experts predict a new look for the real estate market based on planning and infrastructure. - Vietnam.vn",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOUkZJWHRkOFJxN0hvUnRZQWtGTnlCZGgydHFFYUpiRTU1Q0NfVEltdThuTkI0cjMtNUVrOHd6YmVuTHhmcXlZaThaTDg1SEVmX1VJMUVZSTlVbTdFMzY5d053Y1lVQXRCcGxnOFRSUW1jVnNqUTc2UDdOZy1pZXlQVUx5VkszQTA1U1hKNm1xeHVUVXRDZ1Y5MWRSbkQySl9v?oc=5\" target=\"_blank\">Experts predict a new look for the real estate market based on planning and infrastructure.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
+        "similarity_excluded": "No",
+        "score": 0,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://www.constructiondive.com/news/dotted-line-contract-provisions-construction-neighbor-brooklyn-collapse/877266/",
+        "date": "2026-12-15",
+        "title": "Dotted Line: Contractor provisions for the construction site next door",
+        "summary": "<p>In the wake of the Brooklyn building collapse, lawyers say contractors should make exhaustive efforts to contact adjacent building owners and put sensors in place to track structural changes.</p>",
+        "similarity_excluded": "No",
+        "score": 4,
         "status": "processed",
         "tweet": null
     }
