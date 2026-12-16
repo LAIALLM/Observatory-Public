@@ -1,26 +1,5 @@
 [
     {
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnBwYmY5OEhxZWhUdEhzQ3UxeWgtVW9uMGQyeHAxdlRZcEpZMmZUZ0tVbWhLd0V0ZEUtX2VuTkFTNUlEMFhGWldicTRNVU9admlTSWdneWhldTNJdzR6WUwzOEVoMnBGaGpEcjI0dFJpeGYtZHBvY3JlZURGWU5wdXM4VTZQblZiR0hMZW0zU2F4ekRTZFdrMUtR?oc=5",
-        "date": "2026-12-06",
-        "title": "Sejong Smart City Complex Leads 9,666 Homes Up for Subscription - Seoul Economic Daily",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnBwYmY5OEhxZWhUdEhzQ3UxeWgtVW9uMGQyeHAxdlRZcEpZMmZUZ0tVbWhLd0V0ZEUtX2VuTkFTNUlEMFhGWldicTRNVU9admlTSWdneWhldTNJdzR6WUwzOEVoMnBGaGpEcjI0dFJpeGYtZHBvY3JlZURGWU5wdXM4VTZQblZiR0hMZW0zU2F4ekRTZFdrMUtR?oc=5\" target=\"_blank\">Sejong Smart City Complex Leads 9,666 Homes Up for Subscription</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seoul Economic Daily</font>",
-        "similarity_excluded": "No",
-        "score": 9,
-        "status": "processed",
-        "tweet": "\ud83c\uddf0\ud83c\uddf7 NEWS: Sejong Smart City Complex leads subscription for 9,666 homes."
-    },
-    {
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnBwYmY5OEhxZWhUdEhzQ3UxeWgtVW9uMGQyeHAxdlRZcEpZMmZUZ0tVbWhLd0V0ZEUtX2VuTkFTNUlEMFhGWldicTRNVU9admlTSWdneWhldTNJdzR6WUwzOEVoMnBGaGpEcjI0dFJpeGYtZHBvY3JlZURGWU5wdXM4VTZQblZiR0hMZW0zU2F4ekRTZFdrMUtR?oc=5",
-        "date": "2026-12-06",
-        "title": "Sejong Smart City Complex Leads 9,666 Homes Up for Subscription - Seoul Economic Daily",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnBwYmY5OEhxZWhUdEhzQ3UxeWgtVW9uMGQyeHAxdlRZcEpZMmZUZ0tVbWhLd0V0ZEUtX2VuTkFTNUlEMFhGWldicTRNVU9admlTSWdneWhldTNJdzR6WUwzOEVoMnBGaGpEcjI0dFJpeGYtZHBvY3JlZURGWU5wdXM4VTZQblZiR0hMZW0zU2F4ekRTZFdrMUtR?oc=5\" target=\"_blank\">Sejong Smart City Complex Leads 9,666 Homes Up for Subscription</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seoul Economic Daily</font>",
-        "similarity_excluded": "No",
-        "score": 9,
-        "status": "posted",
-        "tweet": "\ud83c\uddf0\ud83c\uddf7 NEWS: Sejong Smart City Complex leads 9,666 homes up for subscription.",
-        "type": "news"
-    },
-    {
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGtjVXJjUjRXRDFEaXktWUFrSHZjVHdRQ09NVzVqN1lxbFREd0IzQ0c5aWRGYnpjYlByRHdJRzQ2SkhYWUtNd1VuUDdRUTZkbXJ3Y1p4aDNWZ3hEYkMtUWs2NFlMM3Y0SWkxUVZOTU9kTWk4LTg2a21EM2M1dVZCTzNWQ2dZTEZn?oc=5",
         "date": "2026-12-07",
         "title": "Hyundai Engineering & Construction Targets Advanced Markets With Energy Value Chain - \uc870\uc120\uc77c\ubcf4",
@@ -358,5 +337,12 @@
         "score": 4,
         "status": "processed",
         "tweet": null
+    },
+    {
+        "link": null,
+        "date": "2026-12-16",
+        "status": "posted",
+        "tweet": "Bitcoin ASIC deployments total 25M units at $3,200 average cost.\nEthereum validator setups total 1.1M nodes at $1,800 average cost.",
+        "type": "crypto"
     }
 ]
