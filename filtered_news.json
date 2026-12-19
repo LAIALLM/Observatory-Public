@@ -617,5 +617,15 @@
         "status": "posted",
         "tweet": "\ud83c\uddfa\ud83c\uddf8 Microsoft Azure data centers transferred 420 petabytes daily in 2025.\n$MSFT",
         "type": "infrastructure"
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMEk2V0JQQ2RVYVFKbU1CUjhya3h5MjJhWmF0MjNvWlJfTldlUkRnaU9vTl85NEM0M0tKYW1MNk1Hd0ZXUmxfTkN1YXJtOFJ5cnF1d2FsbEZHWldRZW13bGlIcTFrN2tHQkpCMTJJRmt6Tl81Z09zYmNfdnBfLTVvZ1pDQWc0WGc5blFFcDh6cTU0QVFzbkJlbzU0TDhQQTNCTUVfMzUyME5LUnZjbGlmU1RhckdqRXFnbkswSXAyM29udw?oc=5",
+        "date": "2026-12-18",
+        "title": "Interview: CEO of Syracuse-based aviation systems company talks drone infrastructure - WSYR",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMEk2V0JQQ2RVYVFKbU1CUjhya3h5MjJhWmF0MjNvWlJfTldlUkRnaU9vTl85NEM0M0tKYW1MNk1Hd0ZXUmxfTkN1YXJtOFJ5cnF1d2FsbEZHWldRZW13bGlIcTFrN2tHQkpCMTJJRmt6Tl81Z09zYmNfdnBfLTVvZ1pDQWc0WGc5blFFcDh6cTU0QVFzbkJlbzU0TDhQQTNCTUVfMzUyME5LUnZjbGlmU1RhckdqRXFnbkswSXAyM29udw?oc=5\" target=\"_blank\">Interview: CEO of Syracuse-based aviation systems company talks drone infrastructure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSYR</font>",
+        "similarity_excluded": "No",
+        "score": 4,
+        "status": "processed",
+        "tweet": null
     }
 ]
