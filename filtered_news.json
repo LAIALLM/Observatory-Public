@@ -584,5 +584,12 @@
         "status": "posted",
         "tweet": "Alphabet $GOOGL data centers\n\ud83c\uddee\ud83c\uddea Ireland\ntransferred 1.2 exabytes daily.",
         "type": "infrastructure"
+    },
+    {
+        "link": null,
+        "date": "2026-12-20",
+        "status": "posted",
+        "tweet": "Alphabet data centers in \ud83c\uddfa\ud83c\uddf8 processed 6.8 exabytes daily in Q4 2025.\n$GOOGL",
+        "type": "infrastructure"
     }
 ]
