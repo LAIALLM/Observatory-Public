@@ -1,12 +1,5 @@
 [
     {
-        "link": null,
-        "date": "2026-12-12",
-        "status": "posted",
-        "tweet": "Bitcoin mining concentration 2026:\n\ud83c\uddfa\ud83c\uddf8 USA 37%\n\ud83c\uddf7\ud83c\uddfa Russia 23%\n\ud83c\uddf0\ud83c\uddff Kazakhstan 14%\n\nEthereum: 0% mining post-PoS.",
-        "type": "crypto"
-    },
-    {
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUVJ5YXRmN2wzTXd5VVdadWlzZ3VWbUNjVTVPSzZXTlFWcGVrN0hXMlZfbUZHa2hnVExEVXVTVHRkTmdjdGdGRGFhM3VKR3YwRDBmTVk1MUppd0JwRHNCdm5WSGV5b0psZHJCdHM1aG5vVWZZSGxkdlJGTHlFRGRXNVlsT2RHUWtQOVBINEhuVWpQTlYwdElxY3RTRjRmQU5rSTVmVy1tdFBUZ2o5aWxCWnl4dVpaLVc0ZjVv?oc=5",
         "date": "2026-12-13",
         "title": "Ukraine faces widespread power outages as Russia continues targeting energy infrastructure - The Kyiv Independent",
@@ -558,5 +551,13 @@
         "status": "posted",
         "tweet": "Google's \ud83c\uddfa\ud83c\uddf8 data centers processed 40 exabytes of data daily in 2025.",
         "type": "infrastructure"
+    },
+    {
+        "link": null,
+        "date": "2026-12-22",
+        "status": "posted",
+        "tweet": "Projected new metro kilometers 2026-2030\n\n1. \ud83c\udde8\ud83c\uddf3 Shanghai\n2. \ud83c\udde8\ud83c\uddf3 Beijing\n3. \ud83c\uddee\ud83c\uddf3 Delhi\n4. \ud83c\udde8\ud83c\uddf3 Shenzhen\n5. \ud83c\uddee\ud83c\uddf3 Mumbai",
+        "type": "statistical",
+        "category": "infrastructural projects"
     }
 ]
