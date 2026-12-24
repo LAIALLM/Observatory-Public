@@ -659,5 +659,15 @@
         "score": 7,
         "status": "processed",
         "tweet": null
+    },
+    {
+        "link": "https://www.enr.com/articles/64622-three-dead-two-injured-in-warehouse-collapse-near-texas-border",
+        "date": "2026-12-23",
+        "title": "Three Dead, Two Hospitalized in Warehouse Collapse Near Texas Border",
+        "summary": "Authorities are investigating the fatal collapse of a 40,000-sq-ft warehouse under construction north of Laredo, Texas, that left three workers dead and two hospitalized.",
+        "similarity_excluded": "No",
+        "score": 4,
+        "status": "processed",
+        "tweet": null
     }
 ]
