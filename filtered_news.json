@@ -676,5 +676,13 @@
         "status": "posted",
         "tweet": "\ud83c\uddfa\ud83c\uddf8 United States\nAWS data centers transferred 120 exabytes daily in 2025\n$AMZN",
         "type": "infrastructure"
+    },
+    {
+        "link": null,
+        "date": "2026-12-24",
+        "status": "posted",
+        "tweet": "Projected 2026 GDP growth (%)\n\n1. \ud83c\uddee\ud83c\uddf3 India 6.8\n2. \ud83c\uddfb\ud83c\uddf3 Vietnam 6.5\n3. \ud83c\uddf5\ud83c\udded Philippines 6.1\n4. \ud83c\udde7\ud83c\udde9 Bangladesh 5.9\n5. \ud83c\uddf0\ud83c\uddea Kenya 5.7",
+        "type": "statistical",
+        "category": "countries"
     }
 ]
