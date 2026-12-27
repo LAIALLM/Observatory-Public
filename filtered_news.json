@@ -311,5 +311,35 @@
         "score": 6,
         "status": "processed",
         "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZUxCc25IdE9RMWZBOTM2WjB6bEJmZWtxQ1lRVzkwMU5nemg3NTN1RldaTXZpeGttU25fQlpfbzhoeThKcHJycGhxSDVyUXl1b3UxYUlsTk81b19mTVI4YUZ6UlExc2lqWnE4SUFnOHVnVnZwbWYyYWxQWmlSSm83Y3oybGphRkNvbDl1eG1teDhmRzZlTWRmLU9NaUxUNVlyazRlZlNkUlNmNW5HMmo5SmtOUDllUQ?oc=5",
+        "date": "2026-12-27",
+        "title": "It\u2019s time to address Pennsylvania\u2019s school infrastructure needs | Opinion - PennLive.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPZUxCc25IdE9RMWZBOTM2WjB6bEJmZWtxQ1lRVzkwMU5nemg3NTN1RldaTXZpeGttU25fQlpfbzhoeThKcHJycGhxSDVyUXl1b3UxYUlsTk81b19mTVI4YUZ6UlExc2lqWnE4SUFnOHVnVnZwbWYyYWxQWmlSSm83Y3oybGphRkNvbDl1eG1teDhmRzZlTWRmLU9NaUxUNVlyazRlZlNkUlNmNW5HMmo5SmtOUDllUQ?oc=5\" target=\"_blank\">It\u2019s time to address Pennsylvania\u2019s school infrastructure needs | Opinion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PennLive.com</font>",
+        "similarity_excluded": "No",
+        "score": 0,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeVRjbFRibzRJdlJIUFAxTHl4Sm9zMkk4aUJsWkZUZnY0NWp6bnBEY0Znanl3TzJUaGZId2JsV1VGbjdKZVhIN0hTOW92WDNpNFdZMEplUUo3MXBueUMyUkFXSFAyYnUteVB5NGI3elUwSUtUWmVyT1hJSU1sZHVtUmJ3dzlCdlNrOE4wdWlZa29MWU9NSVRZeE9Fa0ZRMTUxakVpSFNn?oc=5",
+        "date": "2026-12-27",
+        "title": "Perez links Cadillac\u2019s brake problems to infrastructure shortcomings - Grandprix.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQeVRjbFRibzRJdlJIUFAxTHl4Sm9zMkk4aUJsWkZUZnY0NWp6bnBEY0Znanl3TzJUaGZId2JsV1VGbjdKZVhIN0hTOW92WDNpNFdZMEplUUo3MXBueUMyUkFXSFAyYnUteVB5NGI3elUwSUtUWmVyT1hJSU1sZHVtUmJ3dzlCdlNrOE4wdWlZa29MWU9NSVRZeE9Fa0ZRMTUxakVpSFNn?oc=5\" target=\"_blank\">Perez links Cadillac\u2019s brake problems to infrastructure shortcomings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Grandprix.com</font>",
+        "similarity_excluded": "Yes",
+        "score": 0,
+        "status": "skipped",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYjdXSS01eW9MMHRhbnN0RzNtc1hrbjA5dEwyakdYM1lySHdhNS12T2xTOUxmY3NIU3k2SFpVeHlMSFQ4ejBrbmJUN0hQa2szQjRVQzI1bGFNY09NTjFyaUdCa0J3RVBVdjBNYk5FRks3eWtfelZBaF9LenhjYjQ0TkpzTWlPVUV2V1NjbVNwb3kwUU41RXU0dVpjNVl5Y1pJSlZZM3l1SVNrN1o0MWhXR3dkd1hxMmM?oc=5",
+        "date": "2026-12-27",
+        "title": "Riyadh Ranks 2nd Globally in Smart City Tech Innovation for 'Bus On Demand' Service - ASHARQ AL-AWSAT English",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPYjdXSS01eW9MMHRhbnN0RzNtc1hrbjA5dEwyakdYM1lySHdhNS12T2xTOUxmY3NIU3k2SFpVeHlMSFQ4ejBrbmJUN0hQa2szQjRVQzI1bGFNY09NTjFyaUdCa0J3RVBVdjBNYk5FRks3eWtfelZBaF9LenhjYjQ0TkpzTWlPVUV2V1NjbVNwb3kwUU41RXU0dVpjNVl5Y1pJSlZZM3l1SVNrN1o0MWhXR3dkd1hxMmM?oc=5\" target=\"_blank\">Riyadh Ranks 2nd Globally in Smart City Tech Innovation for 'Bus On Demand' Service</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ASHARQ AL-AWSAT English</font>",
+        "similarity_excluded": "No",
+        "score": 0,
+        "status": "processed",
+        "tweet": null
     }
 ]
