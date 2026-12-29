@@ -1,20 +1,6 @@
 [
     {
         "link": null,
-        "date": "2026-12-19",
-        "status": "posted",
-        "tweet": "\ud83c\udde8\ud83c\uddf3 China mining ban raised Bitcoin relocation costs to $2.4B in new \ud83c\uddfa\ud83c\uddf8 facilities by 2025.  \nEthereum under \ud83c\uddea\ud83c\uddfa rules uses 99% less infrastructure energy at $0.3B.",
-        "type": "crypto"
-    },
-    {
-        "link": null,
-        "date": "2026-12-19",
-        "status": "posted",
-        "tweet": "Alphabet $GOOGL data centers\n\ud83c\uddee\ud83c\uddea Ireland\ntransferred 1.2 exabytes daily.",
-        "type": "infrastructure"
-    },
-    {
-        "link": null,
         "date": "2026-12-20",
         "status": "posted",
         "tweet": "Alphabet data centers in \ud83c\uddfa\ud83c\uddf8 processed 6.8 exabytes daily in Q4 2025.\n$GOOGL",
@@ -324,5 +310,56 @@
         "score": 0,
         "status": "processed",
         "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjdDYVlDdGlUOE9YQVZEdUVpb3hIWnkxaDdPWHM2cmlNXzJNbnZ3TVhpSllQTGl0SV9tMlpoRm5PbE10NndhTU9GSF9tVDhMZ1p6T2NtbXlONGk2TmZMQlJQSnVCYTN6aFI5cXQxX29xaVlrUHU2djdjSUpQTmQ5eXVxWEtaZW1nNjc3ekNpT2ktSUt3?oc=5",
+        "date": "2026-12-29",
+        "title": "The Month in Infrastructure: Who pays and what holds up - SmartBrief",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjdDYVlDdGlUOE9YQVZEdUVpb3hIWnkxaDdPWHM2cmlNXzJNbnZ3TVhpSllQTGl0SV9tMlpoRm5PbE10NndhTU9GSF9tVDhMZ1p6T2NtbXlONGk2TmZMQlJQSnVCYTN6aFI5cXQxX29xaVlrUHU2djdjSUpQTmQ5eXVxWEtaZW1nNjc3ekNpT2ktSUt3?oc=5\" target=\"_blank\">The Month in Infrastructure: Who pays and what holds up</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SmartBrief</font>",
+        "similarity_excluded": "No",
+        "score": 5,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPN0tRT280akk3bXRwSy0wMFZCUkdNQkx4eFczWmhPb29zdDNZblE0N2trZGZnR0NrSnFrUjl5RlJEQ2tyZmx3MlRSdFktbGpuVEd6cE1QV210M3FXZy1YaHlCdFlRcnN6ZHJNQTVwNE44QkVQYW1LNzd0dWVhLXJyY3NRMGpPQ0MtUUxOY2o5clI1TUNteXN4UkJsZ05yZE9aMG4yZ3FvV0tzV2VDT1dtX2JvemR6YUNNMDBmbll2U3hxSFF4clFHZFhlaDZGbEJyeDBjMTB1cmV3N2ozUlM4ajlWUWtTQUVqYURrLUx4Tk02cTBaaE9oMkc2SlNtcmc?oc=5",
+        "date": "2026-12-29",
+        "title": "Super Energy Power Plant Infrastructure Fund Reports No Agenda Proposals for 2027 Meeting - The Globe and Mail",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxPN0tRT280akk3bXRwSy0wMFZCUkdNQkx4eFczWmhPb29zdDNZblE0N2trZGZnR0NrSnFrUjl5RlJEQ2tyZmx3MlRSdFktbGpuVEd6cE1QV210M3FXZy1YaHlCdFlRcnN6ZHJNQTVwNE44QkVQYW1LNzd0dWVhLXJyY3NRMGpPQ0MtUUxOY2o5clI1TUNteXN4UkJsZ05yZE9aMG4yZ3FvV0tzV2VDT1dtX2JvemR6YUNNMDBmbll2U3hxSFF4clFHZFhlaDZGbEJyeDBjMTB1cmV3N2ozUlM4ajlWUWtTQUVqYURrLUx4Tk02cTBaaE9oMkc2SlNtcmc?oc=5\" target=\"_blank\">Super Energy Power Plant Infrastructure Fund Reports No Agenda Proposals for 2027 Meeting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Globe and Mail</font>",
+        "similarity_excluded": "No",
+        "score": 0,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOWxKUzNsS0R6UEtXaVYtM1FOTmFreENBSFZ2SjZIQVYzYkZJQzFsbDNzanVUVW1kcWY0OVV0dnlIVURNd3ZQV0k5ZWRhNGlmWDlXSklYSHc3WTVFMmVOQXdUMDVodjBNaERaY0ZCWThQZ0s3Wm5OakFBdTVsU3dzNFNiVE1RaXgzZnhET3lGMkRzZ1lKZDk3MHZSeHpFMVlS?oc=5",
+        "date": "2026-12-29",
+        "title": "Pocheon Maps Out 2040 Urban Plan With Garden City, Defense Industry - Seoul Economic Daily",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPOWxKUzNsS0R6UEtXaVYtM1FOTmFreENBSFZ2SjZIQVYzYkZJQzFsbDNzanVUVW1kcWY0OVV0dnlIVURNd3ZQV0k5ZWRhNGlmWDlXSklYSHc3WTVFMmVOQXdUMDVodjBNaERaY0ZCWThQZ0s3Wm5OakFBdTVsU3dzNFNiVE1RaXgzZnhET3lGMkRzZ1lKZDk3MHZSeHpFMVlS?oc=5\" target=\"_blank\">Pocheon Maps Out 2040 Urban Plan With Garden City, Defense Industry</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seoul Economic Daily</font>",
+        "similarity_excluded": "No",
+        "score": 7,
+        "status": "processed",
+        "tweet": null
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56VG5mX1VQNmlZLUlfSWs0MWNLbFNNaWx4eEM3UmN2S1VuZ0RqcnBMcWlva3BlVGJNTy1UYjE0bUcwQUZIOEw1YmtxbHQwdXVsY0lHUExMM1VXUUpHLU5fVGJ1YTJwWVNWdlliMUwwbDl4ZmhLSExsaHhEb3g?oc=5",
+        "date": "2026-12-29",
+        "title": "HUDCO, AIIB Sign $300 Million Loan For Amaravati Development - Sarkaritel.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE56VG5mX1VQNmlZLUlfSWs0MWNLbFNNaWx4eEM3UmN2S1VuZ0RqcnBMcWlva3BlVGJNTy1UYjE0bUcwQUZIOEw1YmtxbHQwdXVsY0lHUExMM1VXUUpHLU5fVGJ1YTJwWVNWdlliMUwwbDl4ZmhLSExsaHhEb3g?oc=5\" target=\"_blank\">HUDCO, AIIB Sign $300 Million Loan For Amaravati Development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sarkaritel.com</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "processed",
+        "tweet": "\ud83c\uddee\ud83c\uddf3 NEWS: HUDCO and AIIB sign $300 million loan for Amaravati development"
+    },
+    {
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56VG5mX1VQNmlZLUlfSWs0MWNLbFNNaWx4eEM3UmN2S1VuZ0RqcnBMcWlva3BlVGJNTy1UYjE0bUcwQUZIOEw1YmtxbHQwdXVsY0lHUExMM1VXUUpHLU5fVGJ1YTJwWVNWdlliMUwwbDl4ZmhLSExsaHhEb3g?oc=5",
+        "date": "2026-12-29",
+        "title": "HUDCO, AIIB Sign $300 Million Loan For Amaravati Development - Sarkaritel.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE56VG5mX1VQNmlZLUlfSWs0MWNLbFNNaWx4eEM3UmN2S1VuZ0RqcnBMcWlva3BlVGJNTy1UYjE0bUcwQUZIOEw1YmtxbHQwdXVsY0lHUExMM1VXUUpHLU5fVGJ1YTJwWVNWdlliMUwwbDl4ZmhLSExsaHhEb3g?oc=5\" target=\"_blank\">HUDCO, AIIB Sign $300 Million Loan For Amaravati Development</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sarkaritel.com</font>",
+        "similarity_excluded": "No",
+        "score": 9,
+        "status": "posted",
+        "tweet": "\ud83c\uddee\ud83c\uddf3 NEWS: HUDCO and AIIB sign $300 million loan for Amaravati development.",
+        "type": "news"
     }
 ]
