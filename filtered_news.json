@@ -1,13 +1,6 @@
 [
     {
         "link": null,
-        "date": "2026-12-21",
-        "status": "posted",
-        "tweet": "Google's \ud83c\uddfa\ud83c\uddf8 data centers processed 40 exabytes of data daily in 2025.",
-        "type": "infrastructure"
-    },
-    {
-        "link": null,
         "date": "2026-12-22",
         "status": "posted",
         "tweet": "Projected new metro kilometers 2026-2030\n\n1. \ud83c\udde8\ud83c\uddf3 Shanghai\n2. \ud83c\udde8\ud83c\uddf3 Beijing\n3. \ud83c\uddee\ud83c\uddf3 Delhi\n4. \ud83c\udde8\ud83c\uddf3 Shenzhen\n5. \ud83c\uddee\ud83c\uddf3 Mumbai",
@@ -474,5 +467,12 @@
         "score": 2,
         "status": "processed",
         "tweet": null
+    },
+    {
+        "link": null,
+        "date": "2026-12-31",
+        "status": "posted",
+        "tweet": "Meta infrastructure in \ud83c\uddeb\ud83c\uddf7 France processed 2.3 exabytes of data per day.",
+        "type": "infrastructure"
     }
 ]
