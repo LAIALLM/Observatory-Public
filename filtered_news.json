@@ -474,5 +474,13 @@
         "status": "posted",
         "tweet": "Meta infrastructure in \ud83c\uddeb\ud83c\uddf7 France processed 2.3 exabytes of data per day.",
         "type": "infrastructure"
+    },
+    {
+        "link": null,
+        "date": "2026-12-31",
+        "status": "posted",
+        "tweet": "\ud83c\uddef\ud83c\uddf5 Tokyo metro population: 37.5 million in 2026\n\ud83c\uddee\ud83c\uddf3 Delhi metro population: 35.9 million in 2026",
+        "type": "statistical",
+        "category": "cities"
     }
 ]
