@@ -338,5 +338,12 @@
         "status": "posted",
         "tweet": "Bitcoin hash rate: \ud83c\uddfa\ud83c\uddf8 US 35%, \ud83c\udde8\ud83c\uddf3 China 21%.\nSolana stake: \ud83c\uddfa\ud83c\uddf8 US 22%, spread across 40+ countries with none above 10%.",
         "type": "crypto"
+    },
+    {
+        "link": null,
+        "date": "2027-01-02",
+        "status": "posted",
+        "tweet": "AWS data centers in \ud83c\uddfa\ud83c\uddf8 United States processed 14 exabytes daily in 2025.\n$AMZN",
+        "type": "infrastructure"
     }
 ]
